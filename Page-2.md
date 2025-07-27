@@ -1,3 +1,3 @@
-Go Back to the main page
+Go Back to the 
 
 You have successfully navigated to page 2.
